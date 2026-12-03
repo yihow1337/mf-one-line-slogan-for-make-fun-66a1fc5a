@@ -1,0 +1,14 @@
+# Build / run output
+output/
+out/
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors / OS
+.DS_Store
+*.swp
